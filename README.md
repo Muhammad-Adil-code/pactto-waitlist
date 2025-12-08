@@ -19,4 +19,4 @@
 ```
 
 **Ready to run!** Execute `npm run dev` to start the development server.
-**contribute with me  mail: adil.mern.ai@gmail.com
+contribute with me  mail: adil.mern.ai@gmail.com
